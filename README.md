@@ -1,6 +1,5 @@
 # Sehijpreet Kaur | Research Portfolio
 
-This repository contains the source code for my research portfolio:
 
 **Live website:** [https://sehijpreet.github.io](https://sehijpreet.github.io)
 
